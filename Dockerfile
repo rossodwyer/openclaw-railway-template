@@ -14,7 +14,7 @@ RUN apt-get update \
     tini \
   && rm -rf /var/lib/apt/lists/*
 
-ARG OPENCLAW_VERSION=2026.9.4
+ARG OPENCLAW_VERSION=2026.12.6
 RUN npm install -g openclaw@${OPENCLAW_VERSION} clawhub@latest
 
 # Backward-compatibility shim for older OPENCLAW_ENTRY values
